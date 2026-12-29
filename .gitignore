@@ -1,0 +1,13 @@
+*.py[codz]
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.pdm-python
+
+# Tambahan wajib
+.venv/
+.pdm-build/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,47 @@
+{
+  "dataset_info": {
+    "total_rows": 30000,
+    "total_features": 23,
+    "train_rows": 24000,
+    "test_rows": 6000,
+    "default_rate_pct": 22.12
+  },
+  "metrics": [
+    {
+      "Model": "FNN Baseline",
+      "Accuracy": 0.8178,
+      "Precision (Gagal Bayar)": 0.6701,
+      "Recall (Gagal Bayar)": 0.3474,
+      "F1-Score (Gagal Bayar)": 0.4576,
+      "ROC-AUC": 0.7632
+    },
+    {
+      "Model": "FNN Tuned (Keras)",
+      "Accuracy": 0.8055,
+      "Precision (Gagal Bayar)": 0.5735,
+      "Recall (Gagal Bayar)": 0.4702,
+      "F1-Score (Gagal Bayar)": 0.5168,
+      "ROC-AUC": 0.7676
+    },
+    {
+      "Model": "XGBoost Tuned",
+      "Accuracy": 0.8063,
+      "Precision (Gagal Bayar)": 0.5717,
+      "Recall (Gagal Bayar)": 0.4959,
+      "F1-Score (Gagal Bayar)": 0.5311,
+      "ROC-AUC": 0.7756
+    }
+  ],
+  "top_features": {
+    "PAY_0": 0.4159,
+    "PAY_2": 0.0751,
+    "PAY_3": 0.0601,
+    "PAY_4": 0.05,
+    "PAY_5": 0.0332,
+    "PAY_6": 0.0315,
+    "PAY_AMT2": 0.0266,
+    "LIMIT_BAL": 0.0263,
+    "PAY_AMT1": 0.0221,
+    "BILL_AMT1": 0.0221
+  }
+}
