@@ -2,9 +2,11 @@
 
 Aplikasi web berbasis *Artificial Intelligence* untuk memprediksi risiko gagal bayar (*default*) nasabah kartu kredit pada bulan berikutnya menggunakan perbandingan dua model: **Feedforward Neural Network (FNN)** dan **XGBoost Classifier**.
 
-🌐 **Tautan Demo Langsung:** [Buka Aplikasi CrediGuard AI di Streamlit Cloud](https://ISI-LINK-STREAMLIT-ANDA-DI-SINI.streamlit.app)
+🌐 **Tautan Demo Langsung:** [Buka Aplikasi CrediGuard AI di Streamlit Cloud](https://crediguard-ai-4hcxhoz42788tgbmqquknw.streamlit.app/)
+## 6. Tautan Demo Langsung
 
----
+Aplikasi dapat diakses secara publik melalui Streamlit Community Cloud pada tautan berikut:
+* **Live App:** [https://crediguard-ai-4hcxhoz42788tgbmqquknw.streamlit.app/](https://crediguard-ai-4hcxhoz42788tgbmqquknw.streamlit.app/)
 
 ## 1. Deskripsi Proyek
 
